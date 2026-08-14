@@ -1,0 +1,251 @@
+countryName,countryCode,population,areaInSqKm,continentName,capital,languages,currencyCode
+Andorra,AD,77006,468.0,Europe,Andorra la Vella,ca,EUR
+United Arab Emirates,AE,9630959,82880.0,Asia,Abu Dhabi,"ar-AE,fa,en,hi,ur",AED
+Afghanistan,AF,37172386,647500.0,Asia,Kabul,"fa-AF,ps,uz-AF,tk",AFN
+Antigua and Barbuda,AG,96286,443.0,North America,St John's,en-AG,XCD
+Anguilla,AI,13254,102.0,North America,The Valley,en-AI,XCD
+Albania,AL,2866376,28748.0,Europe,Tirana,"sq,el",ALL
+Armenia,AM,3090500,29800.0,Asia,Yerevan,hy,AMD
+Angola,AO,30809762,1246700.0,Africa,Luanda,pt-AO,AOA
+Antarctica,AQ,0,1.4E7,Antarctica,,,
+Argentina,AR,44494502,2766890.0,South America,Buenos Aires,"es-AR,en,it,de,fr,gn",ARS
+American Samoa,AS,55465,199.0,Oceania,Pago Pago,"en-AS,sm,to",USD
+Austria,AT,8847037,83858.0,Europe,Vienna,"de-AT,hr,hu,sl",EUR
+Australia,AU,24992369,7686850.0,Oceania,Canberra,en-AU,AUD
+Aruba,AW,105845,193.0,North America,Oranjestad,"nl-AW,pap,es,en",AWG
+Åland,AX,26711,1580.0,Europe,Mariehamn,sv-AX,EUR
+Azerbaijan,AZ,10224900,86600.0,Asia,Baku,"az,ru,hy",AZN
+Bosnia and Herzegovina,BA,3323929,51129.0,Europe,Sarajevo,"bs,hr-BA,sr-BA",BAM
+Barbados,BB,286641,431.0,North America,Bridgetown,en-BB,BBD
+Bangladesh,BD,161356039,144000.0,Asia,Dhaka,"bn-BD,en",BDT
+Belgium,BE,11422068,30510.0,Europe,Brussels,"nl-BE,fr-BE,de-BE",EUR
+Burkina Faso,BF,19751535,274200.0,Africa,Ouagadougou,"fr-BF,mos",XOF
+Bulgaria,BG,7000039,110910.0,Europe,Sofia,"bg,tr-BG,rom",BGN
+Bahrain,BH,1569439,665.0,Asia,Manama,"ar-BH,en,fa,ur",BHD
+Burundi,BI,11175378,27830.0,Africa,Gitega,"fr-BI,rn",BIF
+Benin,BJ,11485048,112620.0,Africa,Porto-Novo,fr-BJ,XOF
+Saint Barthélemy,BL,8450,21.0,North America,Gustavia,fr,EUR
+Bermuda,BM,63968,53.0,North America,Hamilton,"en-BM,pt",BMD
+Brunei,BN,428962,5770.0,Asia,Bandar Seri Begawan,"ms-BN,en-BN",BND
+Bolivia,BO,11353142,1098580.0,South America,Sucre,"es-BO,qu,ay",BOB
+"Bonaire, Sint Eustatius, and Saba",BQ,18012,328.0,North America,Kralendijk,"nl,pap,en",USD
+Brazil,BR,209469333,8511965.0,South America,Brasília,"pt-BR,es,en,fr",BRL
+Bahamas,BS,385640,13940.0,North America,Nassau,en-BS,BSD
+Bhutan,BT,754394,47000.0,Asia,Thimphu,dz,BTN
+Bouvet Island,BV,0,49.0,Antarctica,,,NOK
+Botswana,BW,2254126,600370.0,Africa,Gaborone,"en-BW,tn-BW",BWP
+Belarus,BY,9485386,207600.0,Europe,Minsk,"be,ru",BYN
+Belize,BZ,383071,22966.0,North America,Belmopan,"en-BZ,es",BZD
+Canada,CA,37058856,9984670.0,North America,Ottawa,"en-CA,fr-CA,iu",CAD
+Cocos (Keeling) Islands,CC,628,14.0,Asia,West Island,"ms-CC,en",AUD
+DR Congo,CD,84068091,2345410.0,Africa,Kinshasa,"fr-CD,ln,ktu,kg,sw,lua",CDF
+Central African Republic,CF,4666377,622984.0,Africa,Bangui,"fr-CF,sg,ln,kg",XAF
+Congo Republic,CG,5244363,342000.0,Africa,Brazzaville,"fr-CG,kg,ln-CG",XAF
+Switzerland,CH,8516543,41290.0,Europe,Bern,"de-CH,fr-CH,it-CH,rm",CHF
+Ivory Coast,CI,25069229,322460.0,Africa,Yamoussoukro,fr-CI,XOF
+Cook Islands,CK,21388,240.0,Oceania,Avarua,"en-CK,mi",NZD
+Chile,CL,18729160,756950.0,South America,Santiago,es-CL,CLP
+Cameroon,CM,25216237,475440.0,Africa,Yaoundé,"en-CM,fr-CM",XAF
+China,CN,1411778724,9596960.0,Asia,Beijing,"zh-CN,yue,wuu,dta,ug,za",CNY
+Colombia,CO,49648685,1138910.0,South America,Bogotá,es-CO,COP
+Costa Rica,CR,4999441,51100.0,North America,San José,"es-CR,en",CRC
+Cuba,CU,11338138,110860.0,North America,Havana,"es-CU,pap",CUP
+Cabo Verde,CV,543767,4033.0,Africa,Praia,pt-CV,CVE
+Curaçao,CW,159849,444.0,North America,Willemstad,"nl,pap",XCG
+Christmas Island,CX,1500,135.0,Oceania,Flying Fish Cove,"en,zh,ms-CX",AUD
+Cyprus,CY,1189265,9250.0,Europe,Nicosia,"el-CY,tr-CY,en",EUR
+Czechia,CZ,10625695,78866.0,Europe,Prague,"cs,sk",CZK
+Germany,DE,82927922,357021.0,Europe,Berlin,de,EUR
+Djibouti,DJ,958920,23000.0,Africa,Djibouti,"fr-DJ,ar,so-DJ,aa",DJF
+Denmark,DK,5797446,43094.0,Europe,Copenhagen,"da-DK,en,fo,de-DK",DKK
+Dominica,DM,71625,754.0,North America,Roseau,en-DM,XCD
+Dominican Republic,DO,10627165,48730.0,North America,Santo Domingo,es-DO,DOP
+Algeria,DZ,42228429,2381740.0,Africa,Algiers,ar-DZ,DZD
+Ecuador,EC,17084357,283560.0,South America,Quito,es-EC,USD
+Estonia,EE,1320884,45226.0,Europe,Tallinn,"et,ru",EUR
+Egypt,EG,98423595,1001450.0,Africa,Cairo,"ar-EG,en,fr",EGP
+Western Sahara,EH,273008,266000.0,Africa,,"ar,mey",MAD
+Eritrea,ER,6209262,121320.0,Africa,Asmara,"aa-ER,ar,tig,kun,ti-ER",ERN
+Spain,ES,46723749,504782.0,Europe,Madrid,"es-ES,ca,gl,eu,oc",EUR
+Ethiopia,ET,109224559,1127127.0,Africa,Addis Ababa,"am,en-ET,om-ET,ti-ET,so-ET,sid",ETB
+Finland,FI,5518050,337030.0,Europe,Helsinki,"fi-FI,sv-FI,smn",EUR
+Fiji,FJ,883483,18270.0,Oceania,Suva,"en-FJ,fj",FJD
+Falkland Islands,FK,2638,12173.0,South America,Stanley,en-FK,FKP
+Micronesia,FM,112640,702.0,Oceania,Palikir,"en-FM,chk,pon,yap,kos,uli,woe,nkr,kpg",USD
+Faroe Islands,FO,48497,1399.0,Europe,Tórshavn,"fo,da-FO",DKK
+France,FR,66987244,547030.0,Europe,Paris,"fr-FR,frp,br,co,ca,eu,oc",EUR
+Gabon,GA,2119275,267667.0,Africa,Libreville,fr-GA,XAF
+United Kingdom,GB,66488991,244820.0,Europe,London,"en-GB,cy-GB,gd",GBP
+Grenada,GD,111454,344.0,North America,St. George's,en-GD,XCD
+Georgia,GE,3704500,69700.0,Asia,Tbilisi,"ka,ru,hy,az",GEL
+French Guiana,GF,195506,91000.0,South America,Cayenne,fr-GF,EUR
+Guernsey,GG,65228,78.0,Europe,St Peter Port,"en,nrf",GBP
+Ghana,GH,29767108,239460.0,Africa,Accra,"en-GH,ak,ee,tw",GHS
+Gibraltar,GI,33718,6.5,Europe,Gibraltar,"en-GI,es,it,pt",GIP
+Greenland,GL,56025,2166086.0,North America,Nuuk,"kl,da-GL,en",DKK
+The Gambia,GM,2280102,11300.0,Africa,Banjul,"en-GM,mnk,wof,wo,ff",GMD
+Guinea,GN,12414318,245857.0,Africa,Conakry,fr-GN,GNF
+Guadeloupe,GP,443000,1780.0,North America,Basse-Terre,fr-GP,EUR
+Equatorial Guinea,GQ,1308974,28051.0,Africa,Malabo,"es-GQ,fr,pt",XAF
+Greece,GR,10727668,131940.0,Europe,Athens,"el-GR,en,fr",EUR
+South Georgia and South Sandwich Islands,GS,30,3903.0,Antarctica,Grytviken,en,GBP
+Guatemala,GT,17247807,108890.0,North America,Guatemala City,es-GT,GTQ
+Guam,GU,165768,549.0,Oceania,Hagåtña,"en-GU,ch-GU",USD
+Guinea-Bissau,GW,1874309,36120.0,Africa,Bissau,"pt-GW,pov",XOF
+Guyana,GY,779004,214970.0,South America,Georgetown,en-GY,GYD
+Hong Kong,HK,7396076,1092.0,Asia,Hong Kong,"zh-HK,yue,zh,en",HKD
+Heard and McDonald Islands,HM,0,412.0,Antarctica,,,AUD
+Honduras,HN,9587522,112090.0,North America,Tegucigalpa,"es-HN,cab,miq",HNL
+Croatia,HR,3871833,56542.0,Europe,Zagreb,"hr-HR,sr",EUR
+Haiti,HT,11123176,27750.0,North America,Port-au-Prince,"ht,fr-HT",HTG
+Hungary,HU,9768785,93030.0,Europe,Budapest,hu-HU,HUF
+Indonesia,ID,267663435,1919440.0,Asia,Jakarta,"id,en,nl,jv",IDR
+Ireland,IE,4853506,70280.0,Europe,Dublin,"en-IE,ga-IE",EUR
+Israel,IL,8883800,20770.0,Asia,,"he,ar-IL,en-IL,",ILS
+Isle of Man,IM,84077,572.0,Europe,Douglas,"en,gv",GBP
+India,IN,1352617328,3287590.0,Asia,New Delhi,"en-IN,hi,bn,te,mr,ta,ur,gu,kn,ml,or,pa,as,bh,sat,ks,ne,sd,kok,doi,mni,sit,sa,fr,lus,inc",INR
+British Indian Ocean Territory,IO,4000,60.0,Asia,,en-IO,USD
+Iraq,IQ,38433600,437072.0,Asia,Baghdad,"ar-IQ,ku,hy",IQD
+Iran,IR,81800269,1648000.0,Asia,Tehran,"fa-IR,ku",IRR
+Iceland,IS,353574,103000.0,Europe,Reykjavik,"is,en,de,da,sv,no",ISK
+Italy,IT,60431283,301230.0,Europe,Rome,"it-IT,de-IT,fr-IT,sc,ca,co,sl",EUR
+Jersey,JE,90812,116.0,Europe,Saint Helier,"en,fr,nrf",GBP
+Jamaica,JM,2934855,10991.0,North America,Kingston,en-JM,JMD
+Jordan,JO,9956011,92300.0,Asia,Amman,"ar-JO,en",JOD
+Japan,JP,126529100,377835.0,Asia,Tokyo,ja,JPY
+Kenya,KE,51393010,582650.0,Africa,Nairobi,"en-KE,sw-KE",KES
+Kyrgyzstan,KG,6315800,198500.0,Asia,Bishkek,"ky,uz,ru",KGS
+Cambodia,KH,16249798,181040.0,Asia,Phnom Penh,"km,fr,en",KHR
+Kiribati,KI,115847,811.0,Oceania,Tarawa,"en-KI,gil",AUD
+Comoros,KM,832322,2170.0,Africa,Moroni,"ar,fr-KM",KMF
+St Kitts and Nevis,KN,52441,261.0,North America,Basseterre,en-KN,XCD
+North Korea,KP,25549819,120540.0,Asia,Pyongyang,ko-KP,KPW
+South Korea,KR,51635256,98480.0,Asia,Seoul,"ko-KR,en",KRW
+Kuwait,KW,4137309,17820.0,Asia,Kuwait City,"ar-KW,en",KWD
+Cayman Islands,KY,64174,262.0,North America,George Town,en-KY,KYD
+Kazakhstan,KZ,18276499,2717300.0,Asia,Nur-Sultan,"kk,ru",KZT
+Laos,LA,7061507,236800.0,Asia,Vientiane,"lo,fr,en",LAK
+Lebanon,LB,6848925,10400.0,Asia,Beirut,"ar-LB,fr-LB,en,hy",LBP
+Saint Lucia,LC,181889,616.0,North America,Castries,en-LC,XCD
+Liechtenstein,LI,37910,160.0,Europe,Vaduz,de-LI,CHF
+Sri Lanka,LK,21670000,65610.0,Asia,Colombo,"si,ta,en",LKR
+Liberia,LR,4818977,111370.0,Africa,Monrovia,en-LR,LRD
+Lesotho,LS,2108132,30355.0,Africa,Maseru,"en-LS,st,zu,xh",LSL
+Lithuania,LT,2789533,65200.0,Europe,Vilnius,"lt,ru,pl",EUR
+Luxembourg,LU,607728,2586.0,Europe,Luxembourg,"lb,de-LU,fr-LU",EUR
+Latvia,LV,1926542,64589.0,Europe,Riga,"lv,ru,lt",EUR
+Libya,LY,6678567,1759540.0,Africa,Tripoli,"ar-LY,it,en",LYD
+Morocco,MA,36029138,446550.0,Africa,Rabat,"ar-MA,ber,fr",MAD
+Monaco,MC,38682,1.95,Europe,Monaco,"fr-MC,en,it",EUR
+Moldova,MD,3545883,33843.0,Europe,Chișinău,"ro,ru,gag,tr",MDL
+Montenegro,ME,622345,14026.0,Europe,Podgorica,"sr,hu,bs,sq,hr,rom",EUR
+Saint Martin,MF,37264,53.0,North America,Marigot,fr,EUR
+Madagascar,MG,26262368,587040.0,Africa,Antananarivo,"fr-MG,mg",MGA
+Marshall Islands,MH,58413,181.3,Oceania,Majuro,"mh,en-MH",USD
+North Macedonia,MK,2082958,25333.0,Europe,Skopje,"mk,sq,tr,rmm,sr",MKD
+Mali,ML,19077690,1240000.0,Africa,Bamako,"fr-ML,bm",XOF
+Myanmar,MM,53708395,678500.0,Asia,Nay Pyi Taw,my,MMK
+Mongolia,MN,3170208,1565000.0,Asia,Ulaanbaatar,"mn,ru",MNT
+Macao,MO,631636,254.0,Asia,Macao,"zh,zh-MO,pt",MOP
+Northern Mariana Islands,MP,56882,477.0,Oceania,Saipan,"fil,tl,zh,ch-MP,en-MP",USD
+Martinique,MQ,432900,1100.0,North America,Fort-de-France,fr-MQ,EUR
+Mauritania,MR,4403319,1030700.0,Africa,Nouakchott,"ar-MR,fuc,snk,fr,mey,wo",MRU
+Montserrat,MS,9341,102.0,North America,Plymouth,en-MS,XCD
+Malta,MT,483530,316.0,Europe,Valletta,"mt,en-MT",EUR
+Mauritius,MU,1265303,2040.0,Africa,Port Louis,"en-MU,bho,fr",MUR
+Maldives,MV,515696,300.0,Asia,Malé,"dv,en",MVR
+Malawi,MW,17563749,118480.0,Africa,Lilongwe,"ny,yao,tum,swk",MWK
+Mexico,MX,126190788,1972550.0,North America,Mexico City,es-MX,MXN
+Malaysia,MY,31528585,329750.0,Asia,Kuala Lumpur,"ms-MY,en,zh,ta,te,ml,pa,th",MYR
+Mozambique,MZ,29495962,801590.0,Africa,Maputo,"pt-MZ,vmw",MZN
+Namibia,NA,2448255,825418.0,Africa,Windhoek,"en-NA,af,de,hz,naq",NAD
+New Caledonia,NC,284060,19060.0,Oceania,Noumea,fr-NC,XPF
+Niger,NE,22442948,1267000.0,Africa,Niamey,"fr-NE,ha,kr,dje",XOF
+Norfolk Island,NF,1828,34.6,Oceania,Kingston,en-NF,AUD
+Nigeria,NG,195874740,923768.0,Africa,Abuja,"en-NG,ha,yo,ig,ff",NGN
+Nicaragua,NI,6465513,129494.0,North America,Managua,"es-NI,en",NIO
+The Netherlands,NL,17231017,41526.0,Europe,Amsterdam,"nl-NL,fy-NL",EUR
+Norway,NO,5314336,324220.0,Europe,Oslo,"no,nb,nn,se,fi",NOK
+Nepal,NP,28087871,140800.0,Asia,Kathmandu,"ne,en",NPR
+Nauru,NR,12704,21.0,Oceania,Yaren District,"na,en-NR",AUD
+Niue,NU,2166,260.0,Oceania,Alofi,"niu,en-NU",NZD
+New Zealand,NZ,4885500,268680.0,Oceania,Wellington,"en-NZ,mi",NZD
+Oman,OM,4829483,212460.0,Asia,Muscat,"ar-OM,en,bal,ur",OMR
+Panama,PA,4176873,78200.0,North America,Panama City,"es-PA,en",PAB
+Peru,PE,31989256,1285220.0,South America,Lima,"es-PE,qu,ay",PEN
+French Polynesia,PF,277679,4167.0,Oceania,Papeete,"fr-PF,ty",XPF
+Papua New Guinea,PG,8606316,462840.0,Oceania,Port Moresby,"en-PG,ho,meu,tpi",PGK
+Philippines,PH,106651922,300000.0,Asia,Manila,"tl,en-PH,fil,ceb,ilo,hil,war,pam,bik,bcl,pag,mrw,tsg,mdh,cbk,krj,sgd,msb,akl,ibg,yka,mta,abx",PHP
+Pakistan,PK,212215030,803940.0,Asia,Islamabad,"ur-PK,en-PK,pa,sd,ps,brh",PKR
+Poland,PL,37978548,312685.0,Europe,Warsaw,pl,PLN
+Saint Pierre and Miquelon,PM,7012,242.0,North America,Saint-Pierre,fr-PM,EUR
+Pitcairn Islands,PN,46,47.0,Oceania,Adamstown,en-PN,NZD
+Puerto Rico,PR,3195153,9104.0,North America,San Juan,"en-PR,es-PR",USD
+Palestine,PS,4569087,5970.0,Asia,,ar-PS,ILS
+Portugal,PT,10281762,92391.0,Europe,Lisbon,"pt-PT,mwl",EUR
+Palau,PW,17907,458.0,Oceania,Ngerulmud,"pau,sov,en-PW,tox,ja,fil,zh",USD
+Paraguay,PY,6956071,406750.0,South America,Asunción,"es-PY,gn",PYG
+Qatar,QA,2781677,11437.0,Asia,Doha,"ar-QA,es",QAR
+Réunion,RE,776948,2517.0,Africa,Saint-Denis,fr-RE,EUR
+Romania,RO,19473936,237500.0,Europe,Bucharest,"ro,hu,rom",RON
+Serbia,RS,6982084,88361.0,Europe,Belgrade,"sr,hu,bs,rom",RSD
+Russia,RU,144478050,1.71E7,Europe,Moscow,"ru,tt,xal,cau,ady,kv,ce,tyv,cv,udm,tut,mns,bua,myv,mdf,chm,ba,inh,kbd,krc,av,sah,nog",RUB
+Rwanda,RW,12301939,26338.0,Africa,Kigali,"rw,en-RW,fr-RW,sw",RWF
+Saudi Arabia,SA,33699947,1960582.0,Asia,Riyadh,ar-SA,SAR
+Solomon Islands,SB,652858,28450.0,Oceania,Honiara,"en-SB,tpi",SBD
+Seychelles,SC,96762,455.0,Africa,Victoria,"en-SC,fr-SC",SCR
+Sudan,SD,41801533,1861484.0,Africa,Khartoum,"ar-SD,en,fia",SDG
+Sweden,SE,10183175,449964.0,Europe,Stockholm,"sv-SE,se,sma,fi-SE",SEK
+Singapore,SG,5638676,692.7,Asia,Singapore,"cmn,en-SG,ms-SG,ta-SG,zh-SG",SGD
+Saint Helena,SH,7460,410.0,Africa,Jamestown,en-SH,SHP
+Slovenia,SI,2067372,20273.0,Europe,Ljubljana,"sl,sh",EUR
+Svalbard and Jan Mayen,SJ,2550,62049.0,Europe,Longyearbyen,"no,ru",NOK
+Slovakia,SK,5447011,48845.0,Europe,Bratislava,"sk,hu",EUR
+Sierra Leone,SL,7650154,71740.0,Africa,Freetown,"en-SL,men,tem",SLE
+San Marino,SM,33785,61.2,Europe,San Marino,it-SM,EUR
+Senegal,SN,15854360,196190.0,Africa,Dakar,"fr-SN,wo,fuc,mnk",XOF
+Somalia,SO,15008154,637657.0,Africa,Mogadishu,"so-SO,ar-SO,it,en-SO",SOS
+Suriname,SR,575991,163270.0,South America,Paramaribo,"nl-SR,en,srn,hns,jv",SRD
+South Sudan,SS,8260490,644329.0,Africa,Juba,en,SSP
+São Tomé and Príncipe,ST,197700,1001.0,Africa,São Tomé,pt-ST,STN
+El Salvador,SV,6420744,21040.0,North America,San Salvador,es-SV,USD
+Sint Maarten,SX,40654,21.0,North America,Philipsburg,"nl,en",XCG
+Syria,SY,16906283,185180.0,Asia,Damascus,"ar-SY,ku,hy,arc,fr,en",SYP
+Eswatini,SZ,1136191,17363.0,Africa,Mbabane,"en-SZ,ss-SZ",SZL
+Turks and Caicos Islands,TC,37665,430.0,North America,Cockburn Town,en-TC,USD
+Chad,TD,15477751,1284000.0,Africa,N'Djamena,"fr-TD,ar-TD,sre",XAF
+French Southern Territories,TF,140,7829.0,Antarctica,Port-aux-Français,fr,EUR
+Togo,TG,7889094,56785.0,Africa,Lomé,"fr-TG,ee,hna,kbp,dag,ha",XOF
+Thailand,TH,69428524,514000.0,Asia,Bangkok,"th,en",THB
+Tajikistan,TJ,9100837,143100.0,Asia,Dushanbe,"tg,ru",TJS
+Tokelau,TK,1466,10.0,Oceania,,"tkl,en-TK",NZD
+Timor-Leste,TL,1267972,15007.0,Oceania,Dili,"tet,pt-TL,id,en",USD
+Turkmenistan,TM,5850908,488100.0,Asia,Ashgabat,"tk,ru,uz",TMT
+Tunisia,TN,11565204,163610.0,Africa,Tunis,"ar-TN,fr",TND
+Tonga,TO,103197,748.0,Oceania,Nuku'alofa,"to,en-TO",TOP
+Türkiye,TR,82319724,780580.0,Asia,Ankara,"tr-TR,ku,diq,az,av",TRY
+Trinidad and Tobago,TT,1389858,5128.0,North America,Port of Spain,"en-TT,hns,fr,es,zh",TTD
+Tuvalu,TV,11508,26.0,Oceania,Funafuti,"tvl,en,sm,gil",AUD
+Taiwan,TW,23451837,35980.0,Asia,Taipei,"zh-TW,zh,nan,hak",TWD
+Tanzania,TZ,56318348,945087.0,Africa,Dodoma,"sw-TZ,en,ar",TZS
+Ukraine,UA,40000000,603700.0,Europe,Kyiv,"uk,ru-UA,rom,pl,hu",UAH
+Uganda,UG,42723139,236040.0,Africa,Kampala,"en-UG,lg,sw,ar",UGX
+U.S. Outlying Islands,UM,0,0.0,Oceania,,en-UM,USD
+United States,US,327167434,9629091.0,North America,Washington,"en-US,es-US,haw,fr",USD
+Uruguay,UY,3449299,176220.0,South America,Montevideo,es-UY,UYU
+Uzbekistan,UZ,32955400,447400.0,Asia,Tashkent,"uz,ru,tg",UZS
+Vatican City,VA,921,0.44,Europe,Vatican City,"la,it,fr",EUR
+St Vincent and Grenadines,VC,110211,389.0,North America,Kingstown,"en-VC,fr",XCD
+Venezuela,VE,28870195,912050.0,South America,Caracas,es-VE,VES
+British Virgin Islands,VG,29802,153.0,North America,Road Town,en-VG,USD
+U.S. Virgin Islands,VI,106977,352.0,North America,Charlotte Amalie,en-VI,USD
+Vietnam,VN,95540395,329560.0,Asia,Hanoi,"vi,en,fr,zh,km",VND
+Vanuatu,VU,292680,12200.0,Oceania,Port Vila,"bi,en-VU,fr-VU",VUV
+Wallis and Futuna,WF,16025,274.0,Oceania,Mata-Utu,"wls,fud,fr-WF",XPF
+Samoa,WS,196130,2944.0,Oceania,Apia,"sm,en-WS",WST
+Kosovo,XK,1845300,10908.0,Europe,Pristina,"sq,sr",EUR
+Yemen,YE,28498687,527970.0,Asia,Sanaa,ar-YE,YER
+Mayotte,YT,279471,374.0,Africa,Mamoudzou,fr-YT,EUR
+South Africa,ZA,57779622,1219912.0,Africa,Pretoria,"zu,xh,af,nso,en-ZA,tn,st,ts,ss,ve,nr",ZAR
+Zambia,ZM,17351822,752614.0,Africa,Lusaka,"en-ZM,bem,loz,lun,lue,ny,toi",ZMW
+Zimbabwe,ZW,16868409,390580.0,Africa,Harare,"en-ZW,sn,nr,nd",ZWG
